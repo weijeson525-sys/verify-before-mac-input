@@ -1,0 +1,4 @@
+name: verify_before_mac_input
+title: Verify Before Mac Input
+description: Verify the foreground app and the entered value before simulated keystrokes on the user's Mac, whenever typing, pasting or clicking into a remote Mac app could land in the wrong window.
+category: Work and knowledge
